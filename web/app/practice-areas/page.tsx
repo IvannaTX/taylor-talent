@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site, practiceAreas } from "@/lib/site";
+import { employerCallLabel, practiceAreas, site } from "@/lib/site";
 import { PageHero } from "@/components/site/page-hero";
 import { RecruitingDomains } from "@/components/site/domains";
 import { EngagementModels } from "@/components/site/engagement";
@@ -41,7 +41,7 @@ export default function PracticeAreasPage() {
         eyebrow="Practice areas"
         title="Where Taylor Talent recruits."
         lede="Four practice areas for high-growth VC and PE-backed startups and scale-ups: go-to-market, technical, executive and legal. Roles run from individual contributor through the C-suite."
-        primary={{ label: "Book a Discovery Call", href: site.bookCall }}
+        primary={{ label: employerCallLabel, href: site.bookCall }}
         secondary={{ label: "How a search runs", href: "/companies#search" }}
       />
 

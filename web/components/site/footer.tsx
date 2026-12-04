@@ -1,7 +1,6 @@
 import Link from "next/link";
-import { ArrowUpRight, Linkedin } from "lucide-react";
-import { footerNav, legalNav, site } from "@/lib/site";
-import { cn } from "@/lib/utils";
+import { Linkedin } from "lucide-react";
+import { employerCallLabel, footerNav, legalNav, site } from "@/lib/site";
 import { Wordmark } from "@/components/wordmark";
 
 /**
@@ -28,34 +27,6 @@ const columnLink =
 
 const bottomLink =
   "text-[0.8125rem] leading-5 text-faint transition-colors duration-300 hover:text-ink";
-
-/** Outbound link with the site's standard lifting arrow. */
-function OutboundLink({
-  href,
-  children,
-  className,
-}: {
-  href: string;
-  children: React.ReactNode;
-  className?: string;
-}) {
-  return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={cn("group inline-flex items-center gap-1.5", className)}
-    >
-      {children}
-      <ArrowUpRight
-        className="h-3.5 w-3.5 shrink-0 transition-transform duration-300 ease-apple group-hover:-translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none"
-        strokeWidth={2}
-        aria-hidden
-      />
-      <span className="sr-only">(opens in a new tab)</span>
-    </a>
-  );
-}
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -152,10 +123,7 @@ export function Footer() {
           </p>
 
           <div className="col-start-2 row-start-1 flex flex-wrap items-center justify-end gap-x-2 gap-y-1 text-right lg:col-start-3 lg:flex-col lg:items-end lg:justify-start lg:gap-x-0">
-            {/* Icon rather than the word, and deliberately not an OutboundLink:
-                that component appends the lifting arrow, which reads as clutter
-                beside a brand mark. The new-tab notice moves into the label,
-                and the 36px box keeps a real touch target around a 16px glyph. */}
+            {/* The 36px box keeps a touch target around a 16px glyph. */}
             <a
               href={site.linkedin}
               target="_blank"
@@ -168,9 +136,9 @@ export function Footer() {
             >
               <Linkedin className="h-4 w-4" strokeWidth={2} aria-hidden />
             </a>
-            <OutboundLink href={site.bookCall} className={bottomLink}>
-              Schedule a Discovery Call
-            </OutboundLink>
+            <Link href="/companies#book" className={bottomLink}>
+              {employerCallLabel}
+            </Link>
           </div>
 
           <nav

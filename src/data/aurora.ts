@@ -6,7 +6,7 @@ export interface ProcessStep { n: string; title: string; desc: string; }
 export interface LeaderValueProp { title: string; desc: string; }
 
 export const auroraLinks = {
-  bookCall: "https://calendly.com/taylortalent/business-connect-call-60m",
+  bookCall: "https://scheduler.zoom.us/jarod-taylor-72b2c0/business-connect-call-60m-",
   email: "mailto:jarod@taylortalentpartners.com",
   linkedin: "https://www.linkedin.com/company/taylortalent/"
 };

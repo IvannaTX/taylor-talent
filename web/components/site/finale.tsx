@@ -1,8 +1,8 @@
 "use client";
 
-import { ArrowUpRight, Check } from "lucide-react";
+import { Check } from "lucide-react";
 import { finale } from "@/lib/copy";
-import { site } from "@/lib/site";
+import { candidateContact, site } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 import { Eyebrow, DisplayHead } from "@/components/ui/kit";
 import { Reveal } from "@/components/motion/reveal";
@@ -11,8 +11,8 @@ import { SchedulerArtifact } from "@/components/artifacts/scheduler";
 /**
  * The close.
  *
- * The Calendly booking flow sits directly beside the supporting copy so a
- * visitor can schedule without leaving the page.
+ * Employers can book inline or directly in Zoom. Candidates have a separate
+ * contact path and never see the employer scheduler in this section.
  */
 export function Finale({
   eyebrow = finale.eyebrow,
@@ -20,13 +20,17 @@ export function Finale({
   lede = finale.lede,
   cta = finale.cta,
   bullets = finale.bullets,
+  audience = "employers",
 }: {
   eyebrow?: string;
   title?: string;
   lede?: string;
   cta?: string;
   bullets?: readonly string[];
+  audience?: "employers" | "candidates";
 } = {}) {
+  const employer = audience === "employers";
+
   return (
     <section id="book" className="relative scroll-mt-24 py-section">
       <div className="shell">
@@ -37,7 +41,9 @@ export function Finale({
             className="pointer-events-none absolute -left-24 -top-28 h-80 w-80 rounded-full bg-accent-indigo/[0.12] blur-[100px]"
           />
 
-          <div className="relative grid grid-cols-1 gap-10 p-6 sm:p-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-14 lg:p-14">
+          <div className={employer
+            ? "relative grid grid-cols-1 gap-10 p-6 sm:p-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-14 lg:p-14"
+            : "relative p-6 sm:p-10 lg:p-14"}>
             <div>
               <Reveal blur={false}>
                 <Eyebrow>{eyebrow}</Eyebrow>
@@ -73,30 +79,41 @@ export function Finale({
               </Reveal>
 
               <Reveal delay={0.24}>
-                <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
+                <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                   <Button
-                    href={site.bookCall}
+                    href={employer ? site.bookCall : candidateContact.emailHref}
                     size="lg"
                     className="w-full sm:w-auto"
                   >
                     {cta}
-                    <ArrowUpRight className="h-4 w-4" strokeWidth={2.2} />
                   </Button>
-                  <Button
-                    href={`mailto:${site.email}`}
-                    variant="ghost"
-                    size="lg"
-                    className="w-full sm:w-auto"
-                  >
-                    Or email directly
-                  </Button>
+                  {employer && (
+                    <Button
+                      href={`mailto:${site.email}`}
+                      variant="ghost"
+                      size="lg"
+                      className="w-full sm:w-auto"
+                    >
+                      Or email directly
+                    </Button>
+                  )}
                 </div>
+                {employer && (
+                  <p className="mt-4 text-sm text-muted">
+                    Hiring for your team? Book here. Exploring your next role?{" "}
+                    <a href={candidateContact.href} className="text-ink underline underline-offset-4">
+                      Start on the candidate page.
+                    </a>
+                  </p>
+                )}
               </Reveal>
             </div>
 
-            <Reveal delay={0.16} dir="up">
-              <SchedulerArtifact />
-            </Reveal>
+            {employer && (
+              <Reveal delay={0.16} dir="up">
+                <SchedulerArtifact />
+              </Reveal>
+            )}
           </div>
         </div>
       </div>

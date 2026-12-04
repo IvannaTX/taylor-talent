@@ -11,7 +11,7 @@ import {
   useScroll,
 } from "framer-motion";
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { nav, site } from "@/lib/site";
+import { candidateContact, employerCallLabel, nav, site } from "@/lib/site";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -22,6 +22,9 @@ export function Nav() {
   const [scrolled, setScrolled] = React.useState(false);
   const [open, setOpen] = React.useState(false);
   const pathname = usePathname();
+  const candidatePage = pathname === candidateContact.href;
+  const contactHref = candidatePage ? candidateContact.emailHref : site.bookCall;
+  const contactLabel = candidatePage ? "Email Jarod" : employerCallLabel;
   const reduce = useReducedMotion();
   const { scrollY } = useScroll();
 
@@ -115,16 +118,12 @@ export function Nav() {
 
             <div className="flex items-center gap-2 sm:gap-3">
               <ThemeToggle className="hidden sm:inline-flex" />
-              {/* Full label from lg up, shortened where the bar gets tight —
-                  same destination, so the CTA never wraps or truncates. */}
               <Button
-                href={site.bookCall}
+                href={contactHref}
                 size="sm"
                 className="hidden sm:inline-flex"
               >
-                <span className="hidden lg:inline">Book a Discovery Call</span>
-                <span className="lg:hidden">Book a call</span>
-                <ArrowUpRight className="h-3.5 w-3.5" strokeWidth={2.2} />
+                {contactLabel}
               </Button>
 
               <button
@@ -197,9 +196,8 @@ export function Nav() {
                 }}
                 className="mt-auto flex flex-col gap-5 pt-10"
               >
-                <Button href={site.bookCall} size="lg" className="w-full">
-                  Book a Discovery Call
-                  <ArrowUpRight className="h-4 w-4" strokeWidth={2.2} />
+                <Button href={contactHref} size="lg" className="w-full">
+                  {contactLabel}
                 </Button>
                 <div className="flex items-center justify-between">
                   <span className="eyebrow">Theme</span>

@@ -15,8 +15,8 @@ Two apps live in this repo:
 
 ## `web/` — the site
 
-Dark-first, serif-led, built so the whole page reads as the marketing surface for
-Jarod's Paraform booking flow.
+Dark-first, serif-led recruiting site with separate paths for employers and
+candidates.
 
 ```
 cd web
@@ -58,30 +58,21 @@ For leaders ─ 3 beats, artifact pinned LEFT
   │
 Practice areas ─ dense index (functions / levels / sectors)
 Who you work with ─ facts table + portrait
-Book a Discovery Call ─ scheduler preview beside the CTA
+Book an Employer Call ─ Zoom Scheduler beside the CTA
 ```
 
 Every beat is `claim + artifact + exactly one metric`. That one-metric constraint
 is what stops the page becoming a wall of claims.
 
-The closing **scheduler artifact** is the point of the whole design. It mirrors
-Jarod's actual Paraform page — his avatar, "30 min", Google Meet, and a month-grid
-calendar — so picking a day and time here and clicking through is a continuation
-rather than a new context. The month is real: it is computed client-side after
-mount, with weekends and past dates unavailable. Server render and first hydration
-both use `booking.referenceMonth` in `lib/candidates.ts`, which keeps the two
-markups identical and avoids a hydration mismatch.
-
-If the real booking page changes (duration, platform, host), update `booking` in
-`lib/candidates.ts` to match.
+The employer scheduler embeds Zoom with `?embed=true`. The direct booking CTA
+still works if the embed is blocked. The candidate page at `/leaders` uses
+email until a separate candidate booking link is available.
 
 ### Where things live
 
-- `lib/site.ts` — links + SEO. **`site.bookCall` drives every CTA on the site**,
-  including the scheduler artifact. It is set to
-  `https://calendly.com/taylortalent/business-connect-call-60m`; because it is an http(s) URL, `Button`
-  and the scheduler open it in a new tab with `rel="noopener noreferrer"`
-  automatically.
+- `lib/site.ts` — links + SEO. `site.bookCall` is the employer Zoom booking
+  URL, used for direct booking buttons and the embed. Candidate contact is
+  configured separately in `candidateContact`.
 - `lib/copy.ts` — all copy, including the beat definitions and their metrics.
 - `lib/candidates.ts` — the illustrative data behind the artifacts.
 - `components/artifacts/` — the interface pieces (`chrome`, `console`, `company`,
@@ -156,8 +147,6 @@ centre twice and displaces the shape. See `components/wordmark.tsx`.
   ≥4.94:1 across every hue the hash can produce. Anything on a solid
   `bg-accent-indigo` fill must use `text-on-accent`, not `text-white`: the
   dark-theme indigo is bright enough that white on it is only 3.3:1.
-- All five booking CTAs (nav, hero, finale, footer, scheduler strip) resolve to
-  the Paraform URL and carry `target="_blank" rel="noopener noreferrer"`.
 - All routes prerender static; ~105 kB shared JS.
 
 ### To do before shipping

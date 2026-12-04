@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site } from "@/lib/site";
+import { candidateContact, site } from "@/lib/site";
 import { leaderBeats } from "@/lib/copy";
 import { PageHero } from "@/components/site/page-hero";
 import { BeatRun } from "@/components/beats/run";
@@ -11,12 +11,12 @@ import { Rule } from "@/components/ui/kit";
 import { breadcrumbSchema, jsonLdProps } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "For Leaders",
+  title: candidateContact.label,
   description:
     "A confidential, standing relationship for senior leaders across GTM, product, engineering, customer success, G&A and legal. Nothing is shared without your approval, and no mandate reaches you unless it fits.",
   alternates: { canonical: "/leaders" },
   openGraph: {
-    title: `For Leaders | ${site.name}`,
+    title: `${candidateContact.label} | ${site.name}`,
     description:
       "A confidential, standing relationship for senior leaders. You approve every introduction.",
     url: "/leaders",
@@ -27,12 +27,12 @@ export default function LeadersPage() {
   return (
     <>
       <PageHero
-        eyebrow="For senior leaders"
+        eyebrow={candidateContact.label}
         title="The best time for this conversation is before you need it."
         lede="Senior moves rarely come from a job search. They come from a relationship that already existed when the right mandate appeared. This is that line: private, low-frequency, and entirely on your terms."
         primary={{
-          label: "Start a confidential conversation",
-          href: site.bookCall,
+          label: "Email Jarod",
+          href: candidateContact.emailHref,
         }}
         secondary={{ label: "How it works", href: "#relationship" }}
         aside={<ConfidentialArtifact />}
@@ -67,14 +67,15 @@ export default function LeadersPage() {
       </div>
 
       <Finale
+        audience="candidates"
         eyebrow="Start privately"
         title="A confidential conversation, on your terms."
         lede="No résumé blast and no automatic introduction. Start with the move you want to make, even if the timing is not now."
         bullets={["Nothing shared without approval", "Only relevant senior mandates", "A direct line to Jarod"]}
-        cta="Start a Confidential Conversation"
+        cta="Email Jarod"
       />
 
-      <script {...jsonLdProps(breadcrumbSchema("For Leaders", "/leaders"))} />
+      <script {...jsonLdProps(breadcrumbSchema(candidateContact.label, candidateContact.href))} />
     </>
   );
 }

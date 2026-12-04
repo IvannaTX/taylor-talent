@@ -82,7 +82,7 @@ export function RecruitingDomains() {
             rel="noopener noreferrer"
             className="text-ink underline decoration-line underline-offset-4 transition-colors duration-300 hover:decoration-accent-indigo"
           >
-            book a discovery call
+            book an employer call
           </a>
           .
         </p>

@@ -7,9 +7,8 @@ import {
   useScroll,
   useTransform,
 } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
 import { hero } from "@/lib/copy";
-import { site } from "@/lib/site";
+import { candidateContact, site } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 import { EASE } from "@/components/motion/reveal";
 import { TrustedCompanies } from "@/components/home/TrustedCompanies";
@@ -112,14 +111,16 @@ export function Hero() {
               transition={{ duration: 0.85, delay: 0.54, ease: EASE }}
               className="min-w-0 lg:self-center"
             >
-              <div className="flex items-center justify-center">
+              <div className="flex flex-col flex-wrap items-center justify-center gap-3 sm:flex-row">
                 <Button
                   href={site.bookCall}
                   size="lg"
                   className="w-full sm:w-auto"
                 >
                   {hero.cta}
-                  <ArrowUpRight className="h-4 w-4" strokeWidth={2.2} />
+                </Button>
+                <Button href={candidateContact.href} variant="secondary" size="lg" className="w-full sm:w-auto">
+                  {candidateContact.label}
                 </Button>
               </div>
               <p className="mx-auto mt-4 max-w-[46ch] text-[0.8125rem] leading-relaxed text-faint">

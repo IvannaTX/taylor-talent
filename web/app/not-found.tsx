@@ -36,7 +36,7 @@ export default function NotFound() {
             size="lg"
             className="w-full sm:w-auto"
           >
-            For Leaders
+            For Candidates
           </Button>
         </div>
       </div>

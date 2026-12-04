@@ -8,15 +8,16 @@ import LeaderSteps from "../components/aurora/LeaderSteps.astro";
 import FinalCta from "../components/aurora/FinalCta.astro";
 import Footer from "../components/aurora/Footer.astro";
 import { auroraLinks } from "../data/aurora";
+const candidateEmail = `${auroraLinks.email}?subject=Candidate%20inquiry`;
 ---
 <AuroraLayout title="Taylor Talent Partners — For Senior Leaders">
   <Nav />
   <PageHero
-    eyebrow="For Senior Leaders"
+    eyebrow="For Candidates"
     title="The best moves aren't rushed."
     subtitle="Taylor Talent Partners works with VPs, Directors, and executives who want a long-term relationship with a recruiter — not a transaction when they're already job-hunting."
-    primaryLabel="Start a confidential conversation"
-    primaryHref={auroraLinks.bookCall}
+    primaryLabel="Email Jarod"
+    primaryHref={candidateEmail}
   />
   <LeaderValueProps />
   <LeaderTags />
@@ -24,7 +25,8 @@ import { auroraLinks } from "../data/aurora";
   <FinalCta
     heading="Let's talk about where you're headed."
     subheading="No résumé blast, no pressure — just a confidential conversation about your next move."
-    primaryLabel="Start a confidential conversation"
+    primaryLabel="Email Jarod"
+    primaryHref={candidateEmail}
   />
   <Footer />
 </AuroraLayout>

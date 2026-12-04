@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site } from "@/lib/site";
+import { employerCallLabel, site } from "@/lib/site";
 import { companyBeats } from "@/lib/copy";
 import { PageHero } from "@/components/site/page-hero";
 import { BeatRun } from "@/components/beats/run";
@@ -31,7 +31,7 @@ export default function CompaniesPage() {
         eyebrow="For companies"
         title="The seat is open. The clock is already running."
         lede="Recruiting for high-growth VC and PE-backed startups and scale-ups across go-to-market, technical, executive and legal hiring. You get the whole market, a calibrated shortlist, and a team that stays in the room through the offer."
-        primary={{ label: "Book a Discovery Call", href: site.bookCall }}
+        primary={{ label: employerCallLabel, href: site.bookCall }}
         secondary={{ label: "Practice areas", href: "/practice-areas" }}
       />
 

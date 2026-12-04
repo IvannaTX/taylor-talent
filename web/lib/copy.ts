@@ -15,13 +15,15 @@
  * is what keeps the page from becoming a wall of claims.
  */
 
+import { employerCallLabel } from "@/lib/site";
+
 export const hero = {
   eyebrow: "Startup & scale-up recruiting",
   // Two declarative sentences, the second in the gradient.
   line1: "The Right People",
   line2: "Change Everything.",
   lede: "Taylor Talent is a boutique recruitment firm specializing in talent acquisition solutions for high-growth VC and PE-backed startups and scale-ups, from pre-seed to late stage.",
-  cta: "Book a Discovery Call",
+  cta: employerCallLabel,
   note: "A conversation about the roles you are hiring for, the market for them, and how a search would run.",
   /**
    * Plain text under the hero. Deliberately not inside an animation or an image:
@@ -241,10 +243,10 @@ export const proof = {
 };
 
 export const finale = {
-  eyebrow: "Book a discovery call",
+  eyebrow: "For employers",
   title: "Start a conversation about your hiring.",
   lede: "Bring the roles you are hiring for. You will leave knowing how the market looks for them, what a realistic timeline is, and which engagement model fits.",
-  cta: "Book a Discovery Call",
+  cta: employerCallLabel,
   bullets: [
     "An honest read on the market for the roles you are filling",
     "A realistic compensation band and timeline",

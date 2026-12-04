@@ -7,8 +7,8 @@ import { Reveal, TextReveal } from "@/components/motion/reveal";
 
 export function Contact({
   title = "Bring the role, the constraint and the deadline.",
-  lede = "Thirty minutes. You will leave with an honest read on whether the search is straightforward, hard, or mis-scoped — whether or not we work together.",
-  primaryLabel = "Book an intro call",
+  lede = "You will leave with an honest read on whether the search is straightforward, hard, or mis-scoped — whether or not we work together.",
+  primaryLabel = "Book an employer call",
 }: {
   title?: string;
   lede?: string;
@@ -75,8 +75,8 @@ export function Contact({
 
             <Reveal delay={0.34}>
               <p className="mt-8 max-w-prose text-[0.8125rem] leading-relaxed text-faint">
-                Senior leaders: an intro call is confidential and carries no
-                obligation. Nothing is shared with a client until you say so.
+                Exploring your next role?{" "}
+                <a href="/leaders" className="underline">Visit the candidate page.</a>
               </p>
             </Reveal>
           </div>

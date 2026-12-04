@@ -31,14 +31,16 @@ export const site = {
   email: "jarod@taylortalentpartners.com", 
   linkedin: "https://www.linkedin.com/company/taylortalent/",
 
-  /**
-   * Jarod's live booking page. This single constant drives every CTA on the
-   * site, including the scheduler artifact that closes the homepage. It is an
-   * http(s) URL, so Button and the scheduler open it in a new tab with
-   * rel="noopener noreferrer" automatically. A dedicated scheduling URL can be
-   * swapped in here without touching any component.
-   */
-  bookCall: "https://calendly.com/taylortalent/business-connect-call-60m",
+  /** Employer booking only. Candidate inquiries must use the separate path. */
+  bookCall: "https://scheduler.zoom.us/jarod-taylor-72b2c0/business-connect-call-60m-",
+} as const;
+
+export const employerCallLabel = "Book an Employer Call";
+
+export const candidateContact = {
+  label: "For Candidates",
+  href: "/leaders",
+  emailHref: `mailto:${site.email}?subject=Candidate%20inquiry`,
 } as const;
 
 /**
@@ -131,7 +133,7 @@ export const legalNav = [
 export const nav = [
   { label: "Home", href: "/" },
   { label: "For Companies", href: "/companies" },
-  { label: "For Leaders", href: "/leaders" },
+  candidateContact,
   { label: "Practice Areas", href: "/practice-areas" },
   { label: "About", href: "/about" },
 ] as const;

@@ -180,7 +180,7 @@ export function LegalDocument({ doc }: { doc: LegalDoc }) {
                     rel="noopener noreferrer"
                     className="group inline-flex items-center gap-1.5 text-[0.875rem] text-muted transition-colors duration-300 hover:text-ink"
                   >
-                    Schedule a Discovery Call
+                    Book an Employer Call
                     <ArrowUpRight
                       className="h-3.5 w-3.5 transition-transform duration-300 ease-apple group-hover:-translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none"
                       strokeWidth={2}

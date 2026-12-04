@@ -82,7 +82,7 @@ ${site.founder} has recruited inside and alongside: ${experienceNames}.
 - Home: ${site.url}/
 - Practice areas: ${site.url}/practice-areas
 - For companies (how a search runs): ${site.url}/companies
-- For senior leaders: ${site.url}/leaders
+- For candidates: ${site.url}/leaders
 - About ${site.founder}: ${site.url}/about
 - Terms of Use: ${site.url}/terms
 - Privacy Policy: ${site.url}/privacy
@@ -91,7 +91,8 @@ ${site.founder} has recruited inside and alongside: ${experienceNames}.
 ## Contact
 
 - Email: ${site.email}
-- Book a discovery call: ${site.bookCall}
+- Book an employer call (hiring inquiries only): ${site.bookCall}
+- Candidate inquiries: see ${site.url}/leaders
 - LinkedIn: ${site.linkedin}
 - Location: ${site.location}
 

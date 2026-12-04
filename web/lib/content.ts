@@ -11,7 +11,7 @@ export const hero = {
   eyebrow: "Executive Search · Austin, TX",
   title: ["Hiring decisions", "compound."],
   lede: "Taylor Talent Partners runs executive search and embedded recruiting for companies where a senior hire changes the trajectory — and keeps a confidential line open to the leaders who fill those seats.",
-  primary: { label: "Book an intro call", href: null as string | null },
+  primary: { label: "Book an employer call", href: null as string | null },
   secondary: { label: "How a search runs", href: "/#process" },
   proof: [
     { value: "10 yrs", label: "In search" },
@@ -50,7 +50,7 @@ export const audiences: {
       "Curated mandates, not mass outreach",
       "Built around your next three moves",
     ],
-    cta: { label: "For Leaders", href: "/leaders" },
+    cta: { label: "For Candidates", href: "/leaders" },
   },
 ];
 

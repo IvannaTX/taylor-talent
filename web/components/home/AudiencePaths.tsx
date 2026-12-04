@@ -2,19 +2,20 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Section, SectionHead } from "@/components/ui/kit";
 import { Reveal } from "@/components/motion/reveal";
+import { candidateContact } from "@/lib/site";
 
-/**
- * Three tiles, not four. The company-side and leader-side entries were merged
- * because the person making a hiring decision is a senior leader at a company:
- * splitting them asked the same visitor to choose between two descriptions of
- * their own role.
- */
 const paths = [
   {
-    eyebrow: "For companies and senior leaders",
+    eyebrow: "For companies",
     title: "A search you can see working.",
     body: "See how a search moves from calibration to a signed offer, retained or contingency.",
     href: "/companies",
+  },
+  {
+    eyebrow: candidateContact.label,
+    title: "Explore your next role.",
+    body: "See the roles Taylor Talent recruits for and how to start a private conversation with Jarod.",
+    href: candidateContact.href,
   },
   {
     eyebrow: "Practice areas",
@@ -40,7 +41,7 @@ export function AudiencePaths() {
         align="center"
         size="sm"
       />
-      <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-4">
         {paths.map((path, index) => (
           <Reveal key={path.href} delay={index * 0.07} className="h-full">
             <Link
