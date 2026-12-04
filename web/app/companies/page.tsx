@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { employerCallLabel, site } from "@/lib/site";
+import { employerCallLabel, hiringManagers, site } from "@/lib/site";
 import { companyBeats } from "@/lib/copy";
 import { PageHero } from "@/components/site/page-hero";
 import { BeatRun } from "@/components/beats/run";
@@ -12,15 +12,15 @@ import { Rule } from "@/components/ui/kit";
 import { breadcrumbSchema, jsonLdProps } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "For Companies: How a Search Runs",
+  title: `${hiringManagers.label}: How a Search Runs`,
   description:
     "Recruiting for high-growth VC and PE-backed startups and scale-ups across go-to-market, technical, executive and legal hiring. Calibrated in week one, mapped in full, shortlisted with the reservations left in, retained or contingency.",
-  alternates: { canonical: "/companies" },
+  alternates: { canonical: hiringManagers.href },
   openGraph: {
-    title: `For Companies | ${site.name}`,
+    title: `${hiringManagers.label} | ${site.name}`,
     description:
       "How a search runs: calibration, market map, shortlist, evaluation and close. Retained and contingency engagements.",
-    url: "/companies",
+    url: hiringManagers.href,
   },
 };
 
@@ -28,7 +28,7 @@ export default function CompaniesPage() {
   return (
     <>
       <PageHero
-        eyebrow="For companies"
+        eyebrow={hiringManagers.label}
         title="The seat is open. The clock is already running."
         lede="Recruiting for high-growth VC and PE-backed startups and scale-ups across go-to-market, technical, executive and legal hiring. You get the whole market, a calibrated shortlist, and a team that stays in the room through the offer."
         primary={{ label: employerCallLabel, href: site.bookCall }}
@@ -68,7 +68,7 @@ export default function CompaniesPage() {
         bullets={["A realistic market read", "A calibrated search scope", "A clear path from intake to offer"]}
       />
 
-      <script {...jsonLdProps(breadcrumbSchema("For Companies", "/companies"))} />
+      <script {...jsonLdProps(breadcrumbSchema(hiringManagers.label, hiringManagers.href))} />
     </>
   );
 }

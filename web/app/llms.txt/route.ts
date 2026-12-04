@@ -1,4 +1,4 @@
-import { candidateContact, site, practiceAreas } from "@/lib/site";
+import { candidateContact, hiringManagers, site, practiceAreas } from "@/lib/site";
 import { engagementModels } from "@/lib/copy";
 import { companies } from "@/data/companies";
 import { clients } from "@/data/clients";
@@ -81,7 +81,7 @@ ${site.founder} has recruited inside and alongside: ${experienceNames}.
 
 - Home: ${site.url}/
 - Practice areas: ${site.url}/practice-areas
-- For companies (how a search runs): ${site.url}/companies
+- ${hiringManagers.label} (how a search runs): ${site.url}${hiringManagers.href}
 - For candidates: ${site.url}/leaders
 - About ${site.founder}: ${site.url}/about
 - Terms of Use: ${site.url}/terms

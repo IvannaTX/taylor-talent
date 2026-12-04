@@ -2,14 +2,14 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Section, SectionHead } from "@/components/ui/kit";
 import { Reveal } from "@/components/motion/reveal";
-import { candidateContact } from "@/lib/site";
+import { candidateContact, hiringManagers } from "@/lib/site";
 
 const paths = [
   {
-    eyebrow: "For companies",
+    eyebrow: hiringManagers.label,
     title: "A search you can see working.",
     body: "See how a search moves from calibration to a signed offer, retained or contingency.",
-    href: "/companies",
+    href: hiringManagers.href,
   },
   {
     eyebrow: candidateContact.label,

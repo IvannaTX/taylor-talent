@@ -42,7 +42,7 @@ renders its own artifact directly beneath its copy and the page simply stacks.
 ```
 Hero ─ serif claim + live search console + provenance
   │
-For companies ─ 5 beats, artifact pinned RIGHT
+For Hiring Managers ─ 5 beats, artifact pinned RIGHT
   01 Calibration  → calibration brief      → "Week 1"
   02 Market map   → coverage + pass reasons → "100%"
   03 Shortlist    → candidate cards         → "3–5"
@@ -51,7 +51,7 @@ For companies ─ 5 beats, artifact pinned RIGHT
   │
 References ─ placeholder quotes
   │
-For leaders ─ 3 beats, artifact pinned LEFT
+For Candidates ─ 3 beats, artifact pinned LEFT
   Confidential → redacted record  → "Zero"
   Approval     → intro request    → "You"
   Trajectory   → three moves      → "3 moves"

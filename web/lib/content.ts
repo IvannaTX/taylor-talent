@@ -30,7 +30,7 @@ export const audiences: {
 }[] = [
   {
     key: "companies",
-    eyebrow: "For companies",
+    eyebrow: "For Hiring Managers",
     title: "You have a seat that has to be filled correctly.",
     body: "Retained search for C-suite and VP mandates, or a senior recruiter embedded in your team for a defined stretch. Either way the market map is real, the shortlist is calibrated, and the person who took your intake is the person who closes the offer.",
     bullets: [
@@ -38,11 +38,11 @@ export const audiences: {
       "Embedded and fractional recruiting",
       "Comp benchmarking and org design",
     ],
-    cta: { label: "For Companies", href: "/companies" },
+    cta: { label: "For Hiring Managers", href: "/companies" },
   },
   {
     key: "leaders",
-    eyebrow: "For senior leaders",
+    eyebrow: "For Candidates",
     title: "You are not looking. You are staying informed.",
     body: "A standing, confidential relationship — not a résumé in a database. We talk when there is something worth talking about, and nothing moves without your explicit say-so.",
     bullets: [

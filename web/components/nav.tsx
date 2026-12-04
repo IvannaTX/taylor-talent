@@ -94,7 +94,7 @@ export function Nav() {
                   href={linkItem.href}
                   aria-current={isActive(linkItem.href) ? "page" : undefined}
                   className={cn(
-                    "relative rounded-pill px-3.5 py-2 text-[0.875rem] transition-colors duration-300",
+                    "relative whitespace-nowrap rounded-pill px-2 py-2 text-[0.875rem] transition-colors duration-300 xl:px-3.5",
                     isActive(linkItem.href)
                       ? "text-ink"
                       : "text-muted hover:text-ink",

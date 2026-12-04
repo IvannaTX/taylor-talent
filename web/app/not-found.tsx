@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Button } from "@/components/ui/button";
+import { candidateContact, hiringManagers } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Page not found",
@@ -23,20 +24,20 @@ export default function NotFound() {
             Back to home
           </Button>
           <Button
-            href="/companies"
+            href={hiringManagers.href}
             variant="secondary"
             size="lg"
             className="w-full sm:w-auto"
           >
-            For Companies
+            {hiringManagers.label}
           </Button>
           <Button
-            href="/leaders"
+            href={candidateContact.href}
             variant="secondary"
             size="lg"
             className="w-full sm:w-auto"
           >
-            For Candidates
+            {candidateContact.label}
           </Button>
         </div>
       </div>

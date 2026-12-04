@@ -37,6 +37,8 @@ export const site = {
 
 export const employerCallLabel = "Book an Employer Call";
 
+export const hiringManagers = { label: "For Hiring Managers", href: "/companies" } as const;
+
 export const candidateContact = {
   label: "For Candidates",
   href: "/leaders",
@@ -134,7 +136,7 @@ export const legalNav = [
 
 export const nav = [
   { label: "Home", href: "/" },
-  { label: "For Companies", href: "/companies" },
+  hiringManagers,
   candidateContact,
   { label: "Practice Areas", href: "/practice-areas" },
   { label: "About", href: "/about" },
@@ -170,9 +172,8 @@ export type FooterColumn = {
  * go-to-market, technical, executive, legal, presented as four equal practice
  * areas. That is the same order `site.summary` states in prose.
  *
- * Company is a single link. The three routes it used to duplicate (For
- * Companies, For Leaders, Practice Areas) are already in the primary
- * navigation, and repeating them here was the only reason the column existed.
+ * Company is a single link. The audience and practice-area links are already
+ * in the primary navigation.
  */
 export const footerNav: readonly FooterColumn[] = [
   {
