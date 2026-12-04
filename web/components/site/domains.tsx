@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { practiceAreas, site } from "@/lib/site";
+import { inHouseLegalRoles, lawFirmSearch, practiceAreas, site } from "@/lib/site";
 import { Reveal } from "@/components/motion/reveal";
 
 /**
@@ -14,6 +14,13 @@ export function RecruitingDomains() {
   return (
     <div className="mt-14 space-y-12 sm:mt-16 sm:space-y-14">
       {practiceAreas.map((domain, index) => {
+        const roleGroups = domain.id === "legal-search"
+          ? [
+              { label: "Law firm attorneys", roles: lawFirmSearch.roles },
+              { label: "In-house legal", roles: inHouseLegalRoles },
+            ]
+          : [{ label: "Representative roles", roles: domain.roles }];
+
         return (
           <Reveal key={domain.id} delay={index * 0.05}>
             <section
@@ -39,19 +46,21 @@ export function RecruitingDomains() {
                     {domain.summary}
                   </p>
 
-                  <h4 className="mt-6 font-mono text-[0.5625rem] uppercase tracking-[0.14em] text-faint">
-                    Representative roles
-                  </h4>
-                  <ul className="mt-3 flex flex-wrap gap-1.5">
-                    {domain.roles.map((role) => (
-                      <li
-                        key={role}
-                        className="inline-flex rounded-pill border border-line bg-surface px-3 py-1.5 text-[0.8125rem] text-muted"
-                      >
-                        {role}
-                      </li>
-                    ))}
-                  </ul>
+                  {roleGroups.map(({ label, roles }) => (
+                    <div key={label} className="mt-6">
+                      <h4 className="text-sm font-medium text-ink">{label}</h4>
+                      <ul className="mt-3 flex flex-wrap gap-1.5">
+                        {roles.map((role) => (
+                          <li
+                            key={role}
+                            className="inline-flex rounded-pill border border-line bg-surface px-3 py-1.5 text-sm text-muted"
+                          >
+                            {role}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
                 </div>
               </div>
             </section>
@@ -82,7 +91,7 @@ export function RecruitingDomains() {
             rel="noopener noreferrer"
             className="text-ink underline decoration-line underline-offset-4 transition-colors duration-300 hover:decoration-accent-indigo"
           >
-            book an employer call
+            book a discovery call
           </a>
           .
         </p>

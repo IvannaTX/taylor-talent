@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import Link from "next/link";
 import {
   motion,
   useReducedMotion,
@@ -8,7 +9,7 @@ import {
   useTransform,
 } from "framer-motion";
 import { hero } from "@/lib/copy";
-import { candidateContact, site } from "@/lib/site";
+import { candidateContact, lawFirmRoleList, lawFirmSearch, site } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 import { EASE } from "@/components/motion/reveal";
 import { TrustedCompanies } from "@/components/home/TrustedCompanies";
@@ -103,6 +104,12 @@ export function Hero() {
               <p className="mx-auto mt-4 max-w-[56ch] text-[0.9375rem] leading-relaxed text-faint">
                 {hero.positioning}
               </p>
+              <p className="mx-auto mt-3 max-w-[56ch] text-base leading-relaxed text-muted">
+                <Link href={lawFirmSearch.href} className="font-medium text-ink underline decoration-faint underline-offset-4 hover:decoration-accent-indigo">
+                  Law firm recruiting
+                </Link>
+                : {lawFirmRoleList} searches.
+              </p>
             </motion.div>
 
             <motion.div
@@ -111,7 +118,7 @@ export function Hero() {
               transition={{ duration: 0.85, delay: 0.54, ease: EASE }}
               className="min-w-0 lg:self-center"
             >
-              <div className="flex flex-col flex-wrap items-center justify-center gap-3 sm:flex-row">
+              <div className="flex flex-col items-center gap-3">
                 <Button
                   href={site.bookCall}
                   size="lg"
@@ -119,9 +126,15 @@ export function Hero() {
                 >
                   {hero.cta}
                 </Button>
-                <Button href={candidateContact.href} variant="secondary" size="lg" className="w-full sm:w-auto">
-                  {candidateContact.label}
-                </Button>
+                <p className="text-base leading-relaxed text-muted">
+                  Looking for your next role?{" "}
+                  <Link
+                    href={candidateContact.href}
+                    className="font-medium text-ink underline decoration-faint underline-offset-4 hover:decoration-accent-indigo"
+                  >
+                    {candidateContact.label}
+                  </Link>
+                </p>
               </div>
               <p className="mx-auto mt-4 max-w-[46ch] text-[0.8125rem] leading-relaxed text-faint">
                 {hero.note}

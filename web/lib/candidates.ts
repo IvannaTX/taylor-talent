@@ -179,7 +179,7 @@ export const leaderProfile = {
   fields: [
     { k: "Current company", v: "Withheld until you approve" },
     { k: "Comp expectation", v: "Withheld until you approve" },
-    { k: "Notes from our calls", v: "Private to Jarod" },
+    { k: "Notes from our calls", v: "Confidential · Jarod only" },
   ],
   footnote: "Nothing here is in a client system, an ATS, or a shared pipeline.",
 };

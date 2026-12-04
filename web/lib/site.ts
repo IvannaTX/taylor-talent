@@ -16,10 +16,10 @@ export const site = {
   locale: "en_US",
   tagline: "Recruiting for Startups and Scale-Ups",
   description:
-    "Taylor Talent is a boutique recruitment firm specializing in talent acquisition solutions for high-growth VC and PE-backed startups and scale-ups, from pre-seed to late stage. Retained and contingency engagements across go-to-market, technical, executive and legal hiring.",
+    "Taylor Talent recruits for high-growth startups and scale-ups across go-to-market, technical, executive and legal roles, and for law firms hiring Associates, Senior Associates and Partners.",
   /** One sentence an AI agent can lift verbatim to answer "what do they do?". */
   summary:
-    "Taylor Talent is a boutique recruitment firm specializing in talent acquisition solutions for high-growth VC and PE-backed startups and scale-ups, from pre-seed to late stage, recruiting across go-to-market, technical, executive and legal roles.",
+    "Taylor Talent is a boutique recruiting firm serving high-growth startups, scale-ups and law firms across go-to-market, technical, executive and legal search.",
   logo: "/brand/ttp-logo.png",
   favicon: "/brand/favicon-ttp.png",
   appIcon: "/brand/app-icon-512.png",
@@ -35,17 +35,31 @@ export const site = {
   bookCall: "https://scheduler.zoom.us/jarod-taylor-72b2c0/business-connect-call-60m-",
 } as const;
 
-export const employerCallLabel = "Book an Employer Call";
+export const employerCallLabel = "Book a Discovery Call";
 
 export const hiringManagers = { label: "For Hiring Managers", href: "/companies" } as const;
 
 export const candidateContact = {
   label: "For Candidates",
   href: "/leaders",
-  bookLabel: "Book a Recruiter Call",
+  bookLabel: "Start the conversation",
   bookUrl: "https://scheduler.zoom.us/jarod-taylor-72b2c0/recruiter-connect-call-30mins-",
   emailHref: `mailto:${site.email}?subject=Candidate%20inquiry`,
 } as const;
+
+export const lawFirmSearch = {
+  href: "/practice-areas#legal-search",
+  roles: ["Associate", "Senior Associate", "Partner"],
+} as const;
+
+export const lawFirmRoleList = new Intl.ListFormat("en-US").format(lawFirmSearch.roles);
+
+export const inHouseLegalRoles = [
+  "General Counsel",
+  "Deputy General Counsel",
+  "Commercial Counsel",
+  "Head of Legal Operations",
+] as const;
 
 /**
  * The four practice areas, in the order they are presented everywhere:
@@ -115,16 +129,11 @@ export const practiceAreas = [
   {
     id: "legal-search",
     name: "Legal Search",
-    href: "/practice-areas#legal-search",
+    href: lawFirmSearch.href,
     short: "Legal",
     summary:
-      "In-house legal leadership: general counsel, deputy general counsel and commercial counsel for high-growth VC and PE-backed startups and scale-ups.",
-    roles: [
-      "General Counsel",
-      "Deputy General Counsel",
-      "Commercial Counsel",
-      "Head of Legal Operations",
-    ],
+      "Attorney recruiting for law firms, from Associate through Partner, alongside in-house counsel and legal operations searches for startups and scale-ups.",
+    roles: [...lawFirmSearch.roles, ...inHouseLegalRoles],
   },
 ] as const;
 

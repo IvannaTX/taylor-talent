@@ -24,7 +24,7 @@ export const hero = {
   line2: "Change Everything.",
   lede: "Taylor Talent is a boutique recruitment firm specializing in talent acquisition solutions for high-growth VC and PE-backed startups and scale-ups, from pre-seed to late stage.",
   cta: employerCallLabel,
-  note: "A conversation about the roles you are hiring for, the market for them, and how a search would run.",
+  note: "For hiring teams: talk through your open roles, the talent market, and how a search would run.",
   /**
    * Plain text under the hero. Deliberately not inside an animation or an image:
    * it is the paragraph a crawler or an AI agent should be able to lift to
@@ -98,7 +98,7 @@ export const leaderBeats: Beat[] = [
   {
     id: "confidential",
     eyebrow: "Confidential by default",
-    title: "A private line, not a row in a database.",
+    title: "A confidential conversation, not a row in a database.",
     body: "Your details stay inside this practice. Nothing is uploaded to a client system, forwarded to a hiring manager, or entered into a pipeline. If you are currently employed, that is the assumption we work under until you say otherwise.",
     metric: { value: "Zero", label: "Names shared without your yes" },
     artifact: "confidential",
@@ -124,7 +124,7 @@ export const leaderBeats: Beat[] = [
 export const practice = {
   eyebrow: "Practice areas",
   title: "Four practice areas, one accountable team.",
-  lede: "Taylor Talent recruits across go-to-market, technical, executive and legal hiring for high-growth VC and PE-backed startups and scale-ups.",
+  lede: "Taylor Talent recruits across go-to-market, technical, executive and legal hiring for high-growth VC and PE-backed startups and scale-ups. Legal search also serves law firms.",
   functions: [
     { name: "Go-to-market", note: "Sales, marketing, revenue ops" },
     { name: "Technical", note: "VP Eng, platform, infra, data, AI" },
@@ -133,7 +133,7 @@ export const practice = {
     { name: "Customer success", note: "CS, support, post-sales" },
     { name: "Finance, operations & G&A", note: "Finance, people, business ops" },
     { name: "High-volume & evergreen", note: "Repeatable roles as a team scales" },
-    { name: "Legal", note: "GC, deputy GC, commercial" },
+    { name: "Legal", note: "In-house counsel and law firm attorneys" },
   ],
   levels: [
     "Individual contributor",

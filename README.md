@@ -58,7 +58,7 @@ For Candidates ─ 3 beats, artifact pinned LEFT
   │
 Practice areas ─ dense index (functions / levels / sectors)
 Who you work with ─ facts table + portrait
-Book an Employer Call ─ Zoom Scheduler beside the CTA
+Book a Discovery Call ─ Zoom Scheduler beside the CTA
 ```
 
 Every beat is `claim + artifact + exactly one metric`. That one-metric constraint

@@ -11,12 +11,12 @@ import { breadcrumbSchema, jsonLdProps } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Practice Areas: Go-to-Market, Technical, Executive, Legal",
   description:
-    "Taylor Talent recruits across four practice areas for high-growth VC and PE-backed startups and scale-ups: go-to-market, technical, executive and legal.",
+    "Taylor Talent recruits across go-to-market, technical, executive and legal search, including in-house counsel and law firm Associate, Senior Associate and Partner searches.",
   alternates: { canonical: "/practice-areas" },
   openGraph: {
     title: `Practice Areas | ${site.name}`,
     description:
-      "Go-to-market, technical, executive and legal recruiting for high-growth VC and PE-backed startups and scale-ups.",
+      "Go-to-market, technical, executive and legal recruiting for startups, scale-ups and law firms.",
     url: "/practice-areas",
   },
 };
@@ -40,7 +40,7 @@ export default function PracticeAreasPage() {
       <PageHero
         eyebrow="Practice areas"
         title="Where Taylor Talent recruits."
-        lede="Four practice areas for high-growth VC and PE-backed startups and scale-ups: go-to-market, technical, executive and legal. Roles run from individual contributor through the C-suite."
+        lede="Four practice areas for high-growth startups and scale-ups: go-to-market, technical, executive and legal. Legal search also serves law firms hiring attorneys from Associate through Partner."
         primary={{ label: employerCallLabel, href: site.bookCall }}
         secondary={{ label: "How a search runs", href: "/companies#search" }}
       />

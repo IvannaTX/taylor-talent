@@ -56,7 +56,7 @@ export function Practice() {
                   <span className="display min-w-0 text-[1.125rem] text-ink transition-colors duration-400 sm:text-[1.25rem]">
                     {f.name}
                   </span>
-                  <span className="shrink-0 text-right text-[0.75rem] text-faint">
+                  <span className="max-w-[56%] text-right text-[0.75rem] text-faint">
                     {f.note}
                   </span>
                 </motion.div>

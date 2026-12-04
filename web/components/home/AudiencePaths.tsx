@@ -14,7 +14,7 @@ const paths = [
   {
     eyebrow: candidateContact.label,
     title: "Explore your next role.",
-    body: "See the roles Taylor Talent recruits for and how to start a private conversation with Jarod.",
+    body: "See the roles Taylor Talent recruits for and how to start a confidential conversation with Jarod.",
     href: candidateContact.href,
   },
   {

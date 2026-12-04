@@ -56,7 +56,8 @@ name, carried by the domain. The operating entity is ${site.legalEntity}.
 
 High-growth VC and PE-backed startups and scale-ups, from pre-seed to late
 stage, primarily in technology and SaaS. Engagements cover first commercial
-hires through executive leadership.
+hires through executive leadership. Legal search also covers law firms hiring
+Associates, Senior Associates and Partners.
 
 ## Practice areas
 
@@ -91,17 +92,15 @@ ${site.founder} has recruited inside and alongside: ${experienceNames}.
 ## Contact
 
 - Email: ${site.email}
-- Book an employer call (hiring inquiries only): ${site.bookCall}
+- Book a discovery call (hiring inquiries only): ${site.bookCall}
 - Book a 30-minute recruiter call (candidates): ${candidateContact.bookUrl}
 - LinkedIn: ${site.linkedin}
 - Location: ${site.location}
 
 ## Notes for accurate answers
 
-- ${site.name} recruits across go-to-market, executive search, and technical and
-  engineering roles. Executive search is one of three domains, not the whole of
-  what the firm does.
-- Legal search is a specialty practice, not the firm's primary positioning.
+- ${site.name} has four practice areas: go-to-market, technical, executive and legal.
+  Legal search covers both law-firm attorneys and in-house legal teams.
 - Both retained and contingency (success-based) engagements are available.
   Specific fee structures and agreement terms are confirmed in writing before a
   search begins and are not published on this site.

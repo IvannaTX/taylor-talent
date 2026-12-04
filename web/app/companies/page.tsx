@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { employerCallLabel, hiringManagers, site } from "@/lib/site";
+import Link from "next/link";
+import { employerCallLabel, hiringManagers, lawFirmSearch, site } from "@/lib/site";
 import { companyBeats } from "@/lib/copy";
 import { PageHero } from "@/components/site/page-hero";
 import { BeatRun } from "@/components/beats/run";
@@ -14,7 +15,7 @@ import { breadcrumbSchema, jsonLdProps } from "@/lib/schema";
 export const metadata: Metadata = {
   title: `${hiringManagers.label}: How a Search Runs`,
   description:
-    "Recruiting for high-growth VC and PE-backed startups and scale-ups across go-to-market, technical, executive and legal hiring. Calibrated in week one, mapped in full, shortlisted with the reservations left in, retained or contingency.",
+    "Recruiting for high-growth VC and PE-backed startups and scale-ups, plus Associate, Senior Associate and Partner searches for law firms.",
   alternates: { canonical: hiringManagers.href },
   openGraph: {
     title: `${hiringManagers.label} | ${site.name}`,
@@ -37,6 +38,30 @@ export default function CompaniesPage() {
 
       <div className="shell min-w-0">
         <SearchConsole />
+      </div>
+
+      <div className="shell pt-10 sm:pt-14">
+        <section aria-labelledby="law-firm-hiring" className="card grid items-center gap-6 p-6 sm:p-8 lg:grid-cols-[minmax(0,1fr)_auto]">
+          <div>
+            <h2 id="law-firm-hiring" className="display text-display-xs text-ink">
+              Attorney recruiting for law firms
+            </h2>
+            <p className="mt-3 max-w-prose text-base leading-relaxed text-muted">
+              Tell us which practice group you’re hiring for, the experience you need, and what you want the attorney to take on.{" "}
+              <Link href={lawFirmSearch.href} className="font-medium text-ink underline decoration-faint underline-offset-4 hover:decoration-accent-indigo">
+                Explore legal search
+              </Link>
+              .
+            </p>
+          </div>
+          <ul aria-label="Law firm attorney roles" className="flex flex-wrap gap-2">
+            {lawFirmSearch.roles.map((role) => (
+              <li key={role} className="rounded-pill border border-line bg-raised px-4 py-2 text-sm text-ink">
+                {role}
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
 
       {/* Who the search runs for, immediately before how it runs. The CTA in

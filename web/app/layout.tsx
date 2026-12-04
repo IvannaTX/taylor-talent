@@ -116,7 +116,9 @@ const services = practiceAreas.map((domain) => ({
   areaServed: { "@type": "Country", name: "United States" },
   audience: {
     "@type": "BusinessAudience",
-    name: "High-growth VC and PE-backed startups and scale-ups",
+    name: domain.id === "legal-search"
+      ? "Law firms and in-house legal teams at startups and scale-ups"
+      : "High-growth VC and PE-backed startups and scale-ups",
   },
 }));
 

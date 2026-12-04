@@ -8,7 +8,7 @@ import { Reveal, TextReveal } from "@/components/motion/reveal";
 export function Contact({
   title = "Bring the role, the constraint and the deadline.",
   lede = "You will leave with an honest read on whether the search is straightforward, hard, or mis-scoped — whether or not we work together.",
-  primaryLabel = "Book an employer call",
+  primaryLabel = "Book a Discovery Call",
 }: {
   title?: string;
   lede?: string;
