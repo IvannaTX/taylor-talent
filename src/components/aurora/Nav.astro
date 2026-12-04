@@ -1,6 +1,9 @@
 ---
 import { auroraLinks } from "../../data/aurora";
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
+const isCandidatePage = path === "/leaders";
+const bookingHref = isCandidatePage ? auroraLinks.bookCandidateCall : auroraLinks.bookCall;
+const bookingLabel = isCandidatePage ? "Book a recruiter call" : "Book an employer call";
 const items = [
   { href: "/", label: "Home" },
   { href: "/companies", label: "For Companies" },
@@ -30,7 +33,7 @@ const items = [
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
         </button>
       </div>
-      <a href={auroraLinks.bookCall} class="cta">Book an employer call</a>
+      <a href={bookingHref} class="cta">{bookingLabel}</a>
     </div>
     <details class="mobile-menu">
       <summary aria-label="Open navigation menu">
@@ -40,7 +43,7 @@ const items = [
         {items.map((item) => (
           <a href={item.href} class:list={["mobile-link", { active: path === item.href }]}>{item.label}</a>
         ))}
-        <a href={auroraLinks.bookCall} class="mobile-cta">Book an employer call</a>
+        <a href={bookingHref} class="mobile-cta">{bookingLabel}</a>
       </div>
     </details>
   </div>

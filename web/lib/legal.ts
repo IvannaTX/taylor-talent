@@ -261,7 +261,7 @@ export const privacy: LegalDoc = {
       id: "scheduling",
       title: "Scheduling requests",
       blocks: [
-        "Employer calls are booked through Zoom Scheduler, either in the embedded calendar or on Zoom’s booking page. When you book, you give Zoom the information its form requests, typically your name, email address, and the time you selected, and Zoom passes the booking details to us.",
+        "Employer and candidate calls are booked through separate Zoom Scheduler pages. Employers can also book through an embedded calendar on this site. When you book, you give Zoom the information its form requests, typically your name, email address, and the time you selected, and Zoom passes the booking details to us.",
         "We receive the confirmation, any notes you include, and the calendar invitation. The provider processes the booking under its own privacy policy and may set its own cookies on the page it hosts. We do not control that page.",
         "Calls take place on a standard video meeting platform. We do not record a discovery call without telling you beforehand and getting your agreement.",
       ],

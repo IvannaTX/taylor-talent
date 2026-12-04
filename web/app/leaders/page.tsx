@@ -31,8 +31,8 @@ export default function LeadersPage() {
         title="The best time for this conversation is before you need it."
         lede="Senior moves rarely come from a job search. They come from a relationship that already existed when the right mandate appeared. This is that line: private, low-frequency, and entirely on your terms."
         primary={{
-          label: "Email Jarod",
-          href: candidateContact.emailHref,
+          label: candidateContact.bookLabel,
+          href: candidateContact.bookUrl,
         }}
         secondary={{ label: "How it works", href: "#relationship" }}
         aside={<ConfidentialArtifact />}
@@ -70,9 +70,8 @@ export default function LeadersPage() {
         audience="candidates"
         eyebrow="Start privately"
         title="A confidential conversation, on your terms."
-        lede="No résumé blast and no automatic introduction. Start with the move you want to make, even if the timing is not now."
+        lede="Book 30 minutes on Zoom with Jarod to talk about your next move. No résumé blast and no automatic introduction."
         bullets={["Nothing shared without approval", "Only relevant senior mandates", "A direct line to Jarod"]}
-        cta="Email Jarod"
       />
 
       <script {...jsonLdProps(breadcrumbSchema(candidateContact.label, candidateContact.href))} />

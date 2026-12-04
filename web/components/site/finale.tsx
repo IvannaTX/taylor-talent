@@ -18,7 +18,7 @@ export function Finale({
   eyebrow = finale.eyebrow,
   title = finale.title,
   lede = finale.lede,
-  cta = finale.cta,
+  cta,
   bullets = finale.bullets,
   audience = "employers",
 }: {
@@ -81,22 +81,20 @@ export function Finale({
               <Reveal delay={0.24}>
                 <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                   <Button
-                    href={employer ? site.bookCall : candidateContact.emailHref}
+                    href={employer ? site.bookCall : candidateContact.bookUrl}
                     size="lg"
                     className="w-full sm:w-auto"
                   >
-                    {cta}
+                    {cta ?? (employer ? finale.cta : candidateContact.bookLabel)}
                   </Button>
-                  {employer && (
-                    <Button
-                      href={`mailto:${site.email}`}
-                      variant="ghost"
-                      size="lg"
-                      className="w-full sm:w-auto"
-                    >
-                      Or email directly
-                    </Button>
-                  )}
+                  <Button
+                    href={employer ? `mailto:${site.email}` : candidateContact.emailHref}
+                    variant="ghost"
+                    size="lg"
+                    className="w-full sm:w-auto"
+                  >
+                    {employer ? "Or email directly" : "Email Jarod instead"}
+                  </Button>
                 </div>
                 {employer && (
                   <p className="mt-4 text-sm text-muted">

@@ -1,7 +1,7 @@
 ---
 import { auroraLinks } from "../../data/aurora";
-export interface Props { heading: string; subheading: string; primaryLabel: string; primaryHref?: string; }
-const { heading, subheading, primaryLabel, primaryHref = auroraLinks.bookCall } = Astro.props;
+export interface Props { heading: string; subheading: string; primaryLabel: string; primaryHref?: string; secondary?: { label: string; href: string }; }
+const { heading, subheading, primaryLabel, primaryHref = auroraLinks.bookCall, secondary = { label: "LinkedIn ↗", href: auroraLinks.linkedin } } = Astro.props;
 ---
 <section class="wrap">
   <div data-reveal>
@@ -9,7 +9,7 @@ const { heading, subheading, primaryLabel, primaryHref = auroraLinks.bookCall } 
     <p>{subheading}</p>
     <div class="actions">
       <a href={primaryHref} class="cta">{primaryLabel}</a>
-      <a href={auroraLinks.linkedin} class="outline">LinkedIn ↗</a>
+      <a href={secondary.href} class="outline">{secondary.label}</a>
     </div>
   </div>
 </section>

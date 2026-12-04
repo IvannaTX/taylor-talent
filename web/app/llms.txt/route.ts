@@ -1,4 +1,4 @@
-import { site, practiceAreas } from "@/lib/site";
+import { candidateContact, site, practiceAreas } from "@/lib/site";
 import { engagementModels } from "@/lib/copy";
 import { companies } from "@/data/companies";
 import { clients } from "@/data/clients";
@@ -92,7 +92,7 @@ ${site.founder} has recruited inside and alongside: ${experienceNames}.
 
 - Email: ${site.email}
 - Book an employer call (hiring inquiries only): ${site.bookCall}
-- Candidate inquiries: see ${site.url}/leaders
+- Book a 30-minute recruiter call (candidates): ${candidateContact.bookUrl}
 - LinkedIn: ${site.linkedin}
 - Location: ${site.location}
 

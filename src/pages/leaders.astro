@@ -16,17 +16,18 @@ const candidateEmail = `${auroraLinks.email}?subject=Candidate%20inquiry`;
     eyebrow="For Candidates"
     title="The best moves aren't rushed."
     subtitle="Taylor Talent Partners works with VPs, Directors, and executives who want a long-term relationship with a recruiter — not a transaction when they're already job-hunting."
-    primaryLabel="Email Jarod"
-    primaryHref={candidateEmail}
+    primaryLabel="Book a recruiter call"
+    primaryHref={auroraLinks.bookCandidateCall}
   />
   <LeaderValueProps />
   <LeaderTags />
   <LeaderSteps />
   <FinalCta
     heading="Let's talk about where you're headed."
-    subheading="No résumé blast, no pressure — just a confidential conversation about your next move."
-    primaryLabel="Email Jarod"
-    primaryHref={candidateEmail}
+    subheading="Book 30 minutes on Zoom with Jarod for a confidential conversation about your next move."
+    primaryLabel="Book a recruiter call"
+    primaryHref={auroraLinks.bookCandidateCall}
+    secondary={{ label: "Email Jarod instead", href: candidateEmail }}
   />
   <Footer />
 </AuroraLayout>

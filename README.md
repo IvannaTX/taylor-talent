@@ -65,8 +65,8 @@ Every beat is `claim + artifact + exactly one metric`. That one-metric constrain
 is what stops the page becoming a wall of claims.
 
 The employer scheduler embeds Zoom with `?embed=true`. The direct booking CTA
-still works if the embed is blocked. The candidate page at `/leaders` uses
-email until a separate candidate booking link is available.
+still works if the embed is blocked. The candidate page at `/leaders` links to
+a separate 30-minute Zoom booking page and offers email as a fallback.
 
 ### Where things live
 

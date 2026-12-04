@@ -23,8 +23,8 @@ export function Nav() {
   const [open, setOpen] = React.useState(false);
   const pathname = usePathname();
   const candidatePage = pathname === candidateContact.href;
-  const contactHref = candidatePage ? candidateContact.emailHref : site.bookCall;
-  const contactLabel = candidatePage ? "Email Jarod" : employerCallLabel;
+  const contactHref = candidatePage ? candidateContact.bookUrl : site.bookCall;
+  const contactLabel = candidatePage ? candidateContact.bookLabel : employerCallLabel;
   const reduce = useReducedMotion();
   const { scrollY } = useScroll();
 

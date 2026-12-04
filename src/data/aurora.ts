@@ -7,6 +7,7 @@ export interface LeaderValueProp { title: string; desc: string; }
 
 export const auroraLinks = {
   bookCall: "https://scheduler.zoom.us/jarod-taylor-72b2c0/business-connect-call-60m-",
+  bookCandidateCall: "https://scheduler.zoom.us/jarod-taylor-72b2c0/recruiter-connect-call-30mins-",
   email: "mailto:jarod@taylortalentpartners.com",
   linkedin: "https://www.linkedin.com/company/taylortalent/"
 };

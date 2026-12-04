@@ -40,6 +40,8 @@ export const employerCallLabel = "Book an Employer Call";
 export const candidateContact = {
   label: "For Candidates",
   href: "/leaders",
+  bookLabel: "Book a Recruiter Call",
+  bookUrl: "https://scheduler.zoom.us/jarod-taylor-72b2c0/recruiter-connect-call-30mins-",
   emailHref: `mailto:${site.email}?subject=Candidate%20inquiry`,
 } as const;
 
